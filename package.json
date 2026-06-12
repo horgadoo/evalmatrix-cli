@@ -1,0 +1,15 @@
+{
+  "name": "evalmatrix-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "horgadoo",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/ini.ts && node --experimental-strip-types --check src/scoring.ts && node --experimental-strip-types --check src/evalmatrix.ts",
+    "test": "node --experimental-strip-types --test tests/evalmatrix.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
