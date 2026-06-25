@@ -1,0 +1,3 @@
+{"id":"capital-fr","prompt":"Capital of France?","expected":"Paris","outputs":{"baseline":"Paris","detailed":"Paris is the capital of France.","strict":"Paris"}}
+{"id":"sum-two","prompt":"2 + 2?","expected":"42","outputs":{"baseline":"42","detailed":"The result is 42.","strict":"42"}}
+{"id":"flag-true","prompt":"Return enabled.","expected":"true","outputs":{"baseline":"enabled: true","detailed":"true","strict":"true"}}
